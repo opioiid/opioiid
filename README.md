@@ -36,14 +36,11 @@ around the map or near spawn
 
 pfp by [rira](https://www.pinterest.com/mariacadenzavnaeve/) 𐙚⋆.˚
 
-[<img align='center' width="67" src="https://github.com/user-attachments/assets/5d307173-4786-4716-9423-6c4342df7517" />](https://github.com/strawbyumeno)
-[<img align='center' width="73" src="https://github.com/user-attachments/assets/6c265fc4-5ed6-446c-850b-ec90c144c8a6" />](https://github.com/phiIemon)
-[<img align='center' width="88" src="https://github.com/user-attachments/assets/b82f6515-6894-4eef-ac1c-6b31092eea1d" />](https://github.com/itazura-tenshi)
-[<img align='center' width="109" src="https://github.com/user-attachments/assets/a5503fc8-54da-4ba8-88c7-17cca07dfd56" />](https://github.com/ghostly-sorrows)
-[<img align='center' width="115" src="https://github.com/user-attachments/assets/c081e97a-ad1f-4734-b8d0-be517dbdc5b8" />](https://github.com/angxlpraize)
 
 
-[<img align='center' width="115" src="https://github.com/user-attachments/assets/3ede64a4-33c7-4cfa-8522-5d9f287912c2" />](https://github.com/bastetngeb)
-[<img align='center' width="132" src="https://github.com/user-attachments/assets/0a8fde90-3f4f-4c17-af8b-bebf34d101e5" />](https://github.com/denguemon)
-[<img align='center' width="69" src="https://github.com/user-attachments/assets/3c349584-525b-4595-9180-532d80c76e9f" />](https://github.com/dsm6)
-[<img align='center' width="88" src="https://github.com/user-attachments/assets/9002056c-4a95-4720-913f-32202df0ab24" />](https://github.com/IMLITERALLYNARANCIA)
+<details>
+    <summary>✟ ੭﹕﹒ friends :</summary>
+
+  [himiko](https://github.com/strawbyumeno) , [spec](https://github.com/ghostly-sorrows) , [zj](https://github.com/bastetngeb) , [jamie](https://github.com/dsm6) , [light](https://github.com/itazura-tenshi) , [matty](https://github.com/phiIemon) , [narancia jr](https://github.com/IMLITERALLYNARANCIA) , [nene](https://github.com/angxlpraize) , [jackie](https://github.com/denguemon) , [beedz](https://github.com/B-e-e-d-z) , narancia sr , laura ₊˚⊹৻ꪆ
+
+</details>
