@@ -41,6 +41,6 @@ pfp by [rira](https://www.pinterest.com/mariacadenzavnaeve/) 𐙚⋆.˚
 <details>
     <summary>✟ ੭﹕﹒ friends :</summary>
 
-  [himiko](https://github.com/strawbyumeno) , [spec](https://github.com/ghostly-sorrows) , [zj](https://github.com/bastetngeb) , [jamie](https://github.com/dsm6) , [light](https://github.com/itazura-tenshi) , [matty](https://github.com/phiIemon) , [narancia jr](https://github.com/IMLITERALLYNARANCIA) , [nene](https://github.com/angxlpraize) , [jackie](https://github.com/denguemon) , [beedz](https://github.com/B-e-e-d-z) , narancia sr , laura ₊˚⊹৻ꪆ
+  [himiko](https://github.com/strawbyumeno) , [spec](https://github.com/ghostly-sorrows) , [zj](https://github.com/bastetngeb) , [jamie](https://github.com/dsm6) , [light](https://github.com/itazura-tenshi) , [matty](https://github.com/phiIemon) , [narancia jr](https://github.com/IMLITERALLYNARANCIA) , [nene](https://github.com/angxlpraize) , [jackie](https://github.com/denguemon) , [beedz](https://github.com/B-e-e-d-z) , narancia sr , laura , THE WHOLE POOP SERVER ₊˚⊹৻ꪆ
 
 </details>
