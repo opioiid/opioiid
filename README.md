@@ -18,6 +18,6 @@ after i release this, i don't know if i am going to continue playing or not. unf
 <img width="732" height="277" alt="Screenshot_2026-12-04_053418" src="https://github.com/user-attachments/assets/b899130c-ed9f-4164-9bf9-371c3f9ddad3" />
 <img width="313" height="403" alt="Screenshot_2026-11-03_044952" src="https://github.com/user-attachments/assets/81613443-6874-4449-82fc-9713940cb6e9" />
 <img width="307" height="188" alt="Screenshot_2026-11-03_045011" src="https://github.com/user-attachments/assets/17502933-7bea-4be5-a05e-3490695978f0" />
-
+^^whisper screenshots are from 11/2/2026
 
 I didn't want to play along to this grown persons one sided drama but apparently unadding as a friend on pony town is this serious
