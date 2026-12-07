@@ -1,46 +1,23 @@
-<div align="center">
-<a href="https://github.com/opioiid">
-  <img src="https://github.com/user-attachments/assets/15d64646-c7b6-46d6-8aeb-9486bcb74d24" alt="Banner"  style="width95%; height:auto"/>
-</a>
-</br>
+during the time frame of november 18-30, i noticed that deepaffection had blocked my entire friend group and i. we had given them no reason to block us, but since they "block freely" we just let it go (although i was confused because at some point we were "friends" and before this, they had never blocked me before). Until issues started coming up, such as their friend (irrelevant, i wont be bringing up their name unless necessary) started trying to provoke a fight by sitting on top of my friend. this was all within the same time frame... On November 28th i decided to leave a message on deepaffections ata, trying to figure out what this reoccuring issue was, because we weren't and we would never interact with them first. at all. 
 
-<img align='right' width="260" src='https://github.com/user-attachments/assets/d98fb1fd-9d87-4b4e-99dc-ebfbc2995db6'>
-<div align="center">
+deepaffection has a problematic past, which is why i unadded them and decided to simply just stay away from them instead of involving myself further with them since they do have contact with a predator, manipulator, abuser (and yes, they know about this because they made an entire rentry call out doc about them which you can find here; https://rentry.co/i4snq5ug ). at no point in time did i tell anyone to stay away from them, if i ever shared this information it was with my mutuals and i only shared what was true and NEVER made any false claims. if people decided to cut ties with deepaffection because of this, that is not my problem because i did not tell them in any way to do so. 
 
+in the message i left on their atabook, i wrote exactly this; "hello im staying anon in case you do approve this message, i don't want random people to come for me over a misunderstanding (?) i just wanted to ask why me and my entire friend group are hidden because we have never interacted with you first and we also weren't going to 🤓 i'm genuinely wondering because we have not given you a reason to hide us/have a problem with us. if you are simply bothered by our existence that's ok (???) i just wanted clarification about it because if it was one person i'd understand but it's ALL of us.
 
-<div align="center">
+if you're still angry about me unfriending you without an explanation and that's why you think all of us have a problem with you, i just want to let you know i would rather just not be friends with anyone who has a problematic past or a bad reputation amongst everyone who plays pony town. it doesn't mean i dislike you or i'm plotting against you, it just means i simply don't want to be friends with you and that's as far as that goes. 
 
-⏔⏔۶ৎ⏔⏔
+i hope this doesn't become a further issue and in no way am i trying to threaten you or harass you about this. again, i simply wanted clarification as to why there seems to be one sided drama going on and why i am hearing things from other people." 
 
-c+h freely , w2i or sign my [ata](https://mista.atabook.org) because i might reply late ;-;
+you can still find the message on the atabook, but it has been replaced with an "X" (which im assuming is for privacy reasons). deepaffection replied with (one of) their discord account(s) and called me the nickname "oblivious o" which i don't understand what the point of that was because if i am DIRECTLY asking you about a one sided issue, trying to solve everything and figure out if i did something wrong so i can take accountability, how does that make me oblivious. at this point, if it WAS my fault it just stopped being my fault because i am coming to you, trying to solve an issue in a place where i feel comfortable but is still private so the "issue" doesn't escalate further, and you are shutting me out, calling me a nickname, and trying to redirect me to a different app, i just don't see how it's my fault "anymore." if i already didn't feel comfortable adding you on an app where our interactions are way more private - because you are an adult, i especially don't feel comfortable now that you are literally calling me nicknames? 
 
-around the map or near spawn
+it seemed like the issue would just stop there. i would not get my clarification, but the whole drama would just end there but clearly it didn't because a couple days later, i (for a whole other issue i do not see a point in bringing up) go to deepaffections rentry and i see they have a targeted message. the issue with these targeted messages, that we stopped using in middle school, is that no matter how obvious they are, you can never for sure know who they are for. you can only assume. because of the time frame and because i can use my context clues, i am going to assume this is directed towards me. reading this is genuinely upsetting because in this context, "venting" is a strong word. nobody was venting. in the nicest way possible, not having contact with them is a FAVOR because now i do not have to be worried about people thinking i am associated with such a problematic person. discussing why we are blocked and trying to figure out if we did something is something completely different from venting. again, nobody was venting. i know this person has an interesting sense of entitlement because of the amount of popularity they have, but i promise that to us, they are just another person playing the game. the "speak to me directly" part is honestly confusing because if this IS for me, i did speak to them directly... i left a message which only they could see (because their ata is approval only) and like i stated, i left all of my concerns to which the response was a nickname and a redirect. again, with the discord, i HAVE their other discord account. if i wanted to privately message them on an unrestricted app, i would have done so. i would have scrolled to the bottom of my dms list and sent them a message, but like i have mentioned several times in this message, i am not comfortable messaging them privately. leaving that message on the atabook was already pushing it. other than that, i genuinely don't see a point in adding them on discord to discuss this. there is nothing to discuss on my behalf anymore. i did my part by sending that message on atabook, being 100% transparent and honest, and that is where my share ended. if we were simply blocked just because... why not, or simply because they do not like us and do not want to see us, that's absolutely understandable and just that simple statement could have ended this entire situation but clearly that's not the case. still to this day i don't understand what i could have possibly done to this person (which i barely ever even interacted with) to make this discourse spark to this magnitude. also because... this is just pony town and i honestly feel like no pony town misunderstanding, disagreement, or in this case, one sided drama with a minor should last this long. i play this game to have fun with my friends and make ponies. not to argue with people or be called nicknames. 
 
-</div>
-</br>
+after i release this, i don't know if i am going to continue playing or not. unfortunately just writing this already feels like i am doing something wrong - or like something wrong COULD happen (which it won't. i haven't done anything so nothing can happen). i am scared to release this because i have seen the way deepaffection talks to others, very obviously dumbing them down or talking to them like the other person cannot comprehend a basic human interaction, the way they can be forcing to get what they want. and i am also scared to say anything because it just feels like such a non issue that got turned into a huge problem for absolutely no reason at all. i do not want feedback or to bring back old drama at all. i just feel like at this point there is nothing i can do except make this public in hopes of the truth being recognized for what it is, and not for what people are wanting it to be.
 
-<div align="center">
-  
-[<img align='center' width="200" src="https://github.com/user-attachments/assets/e5ea5d17-3cb1-4b5c-abd9-293772cec355" />](https://hot-pants.straw.page/)
-
-![](https://komarev.com/ghpvc/?username=opioiid&color=e5c0b4&style=plastic&label=bois)
-</div>
-
-⏔⏔۶ৎ⏔⏔
-
-<div align="center">
-<a href="https://github.com/opioiid">
-  <img src="https://github.com/user-attachments/assets/0a050bae-7984-4243-b0ee-108b34aab0dd" alt="Banner"  style="width:75%; height:auto"/>
-</a>
-</br>
-
-pfp by [rira](https://www.pinterest.com/mariacadenzavnaeve/) 𐙚⋆.˚
+<img width="575" height="168" alt="Screenshot_2026-12-04_053508" src="https://github.com/user-attachments/assets/a1586f56-fbca-4aa6-a308-44c2a6f41f7e" />
+<img width="732" height="277" alt="Screenshot_2026-12-04_053418" src="https://github.com/user-attachments/assets/b899130c-ed9f-4164-9bf9-371c3f9ddad3" />
+<img width="313" height="403" alt="Screenshot_2026-11-03_044952" src="https://github.com/user-attachments/assets/81613443-6874-4449-82fc-9713940cb6e9" />
+<img width="307" height="188" alt="Screenshot_2026-11-03_045011" src="https://github.com/user-attachments/assets/17502933-7bea-4be5-a05e-3490695978f0" />
 
 
-
-<details>
-    <summary>✟ ੭﹕﹒ friends :</summary>
-
-  [himiko](https://github.com/strawbyumeno) , [spec](https://github.com/ghostly-sorrows) , [zj](https://github.com/bastetngeb) , [jamie](https://github.com/dsm6) , [light](https://github.com/itazura-tenshi) , [matty](https://github.com/phiIemon) , [narancia jr](https://github.com/IMLITERALLYNARANCIA) , [nene](https://github.com/angxlpraize) , [jackie](https://github.com/denguemon) , [beedz](https://github.com/B-e-e-d-z) , narancia sr , laura , THE WHOLE POOP SERVER ₊˚⊹৻ꪆ
-
-</details>
+I didn't want to play along to this grown persons one sided drama but apparently unadding as a friend on pony town is this serious
