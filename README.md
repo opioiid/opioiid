@@ -21,3 +21,5 @@ after i release this, i don't know if i am going to continue playing or not. unf
 ^^whisper screenshots are from 11/2/2026
 
 I didn't want to play along to this grown persons one sided drama but apparently unadding as a friend on pony town is this serious
+
+and the last thing i wanted to say is that after this i absolutely do not want to be involved with this person at ALL. again, i do not want follow ups or responses or absolutely anything, i want to put this aside and pretend this never even happened so i can continue to afkfarm with my hot pants ponies because i just want this to be over already 
