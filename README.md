@@ -42,3 +42,9 @@ pfp by [rira](https://www.pinterest.com/mariacadenzavnaeve/) 𐙚⋆.˚
     <summary>✟ ੭﹕﹒ friends :</summary>
 
   [himiko](https://github.com/strawbyumeno) , [spec](https://github.com/ghostly-sorrows) , [zj](https://github.com/bastetngeb) , [jamie](https://github.com/dsm6) , [light](https://github.com/itazura-tenshi) , [matty](https://github.com/phiIemon) , [narancia jr](https://github.com/IMLITERALLYNARANCIA) , [nene](https://github.com/angxlpraize) , [jackie](https://github.com/denguemon) , [beedz](https://github.com/B-e-e-d-z) , narancia sr , THE WHOLE POOP SERVER ₊˚⊹৻ꪆ
+</div>
+
+<details>
+    <summary>✟ ੭﹕﹒ awards :</summary>
+
+[pt-everypony](https://github.com/pt-everypony) , [PT-OF-CHRISTMAS](https://github.com/PT-OF-CHRISTMAS) , [Knox-Event](https://github.com/Knox-Event) , [cosplaytown](https://github.com/cosplaytown) , [pt-hall-of-media](https://github.com/pt-hall-of-media) , [PonyTown-collective](https://github.com/PonyTown-collective)
