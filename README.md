@@ -21,7 +21,7 @@ around the map or near spawn
 
 <div align="center">
   
-[<img align='center' width="200" src="https://github.com/user-attachments/assets/e5ea5d17-3cb1-4b5c-abd9-293772cec355" />](https://hot-pants.straw.page/)
+[<img align='center' width="200" src="https://github.com/user-attachments/assets/e5ea5d17-3cb1-4b5c-abd9-293772cec355" />](https://fluffle.cc/hot-pants)
 
 ![](https://komarev.com/ghpvc/?username=opioiid&color=e5c0b4&style=plastic&label=bois)
 </div>
