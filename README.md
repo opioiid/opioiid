@@ -12,7 +12,7 @@
 
 ⏔⏔۶ৎ⏔⏔
 
-c+h freely , w2i or sign my [ata](https://mista.atabook.org) because i'll prob reply late to whispers ;-;
+c+h freely , w2i or sign my [ata](https://mista.atabook.org) because i'll prob reply late ;-;
 
 around the map or near spawn, jjba area in safe spanish
 
